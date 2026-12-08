@@ -1,0 +1,4 @@
+# 统一用 LF 存库：client.js 的构建戳按字节校验，换行被改写会导致 sha256 对不上
+* text=auto eol=lf
+*.png binary
+*.ico binary

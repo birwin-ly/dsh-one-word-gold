@@ -1,0 +1,51 @@
+{
+  "name": "dsh-one-word-gold",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "OneWordGold (Yi Zi Qian Jin): find in conversation, account balance chip, per-turn and per-session cost chips, with daily price refresh.",
+  "author": "birwin",
+  "homepage": "./README.md",
+  "icon": "./icon-desktop.png",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon-desktop.png"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "LICENSE",
+    "README.md",
+    "icon.png",
+    "icon-desktop.png",
+    "icon.ico",
+    "bin"
+  ],
+  "engines": {
+    "node": ">=22.15"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "cost",
+    "balance",
+    "search"
+  ]
+}

@@ -1,0 +1,4 @@
+# OneWordGold (Yi Zi Qian Jin): one bundle row for the merged client plugin.
+- insert:
+    - id: one-word-gold
+      name: 'dsh-one-word-gold'
